@@ -41,7 +41,7 @@ Google Cloud コンソールの「Google Auth Platform → ブランディング
 
 ## ファイル
 
-- `index.html`：アプリの概要、主な機能（予定・タスクの表示と追加、家族のタスク、雨雲レーダー）、利用範囲
+- `index.html`：アプリの概要、主な機能（予定・タスクの表示と追加、月間のカレンダー、家族のタスク、雨雲レーダー）、利用範囲
 - `privacy.html`：Google ユーザーデータ（カレンダー、ToDo リスト）の取り扱い
 
 ビルドは不要な静的 HTML です。`main` ブランチの直下をそのまま公開しています（Settings → Pages → Deploy from a branch / `main` / `/ (root)`）。
